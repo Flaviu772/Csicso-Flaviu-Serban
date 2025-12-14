@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Resurse de calcul personale</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Aplicație Web – Resurse de calcul personale</h1>
+</header>
+
+<section id="profil">
+    <h2>Date personale</h2>
+    <p><b>Nume:</b> Csicso</p>
+    <p><b>Prenume:</b> Flaviu</p>
+    <p><b>Email:</b> csicsoflaviu@gmail.com</p>
+</section>
+
+<section id="retea">
+    <h2>Rețeaua personală</h2>
+    <p>
+        Conexiunea la internet este realizată prin cablu, furnizată de Digi,
+        cu o viteză aproximativă de 900 Mbps. Rețeaua include un router
+        principal la care este conectat sistemul de lucru.
+    </p>
+    <img src="retea.png" alt="Diagrama rețea personală">
+</section>
+
+<section id="hardware">
+    <h2>Componente hardware ale sistemului principal</h2>
+    <table>
+        <tr>
+            <th>Componentă</th>
+            <th>Specificație</th>
+        </tr>
+        <tr>
+            <td>Procesor</td>
+            <td>Intel Core i5-12450H</td>
+        </tr>
+        <tr>
+            <td>Memorie RAM</td>
+            <td>16 GB</td>
+        </tr>
+        <tr>
+            <td>Stocare</td>
+            <td>SSD 1 TB</td>
+        </tr>
+        <tr>
+            <td>Sistem de operare</td>
+            <td>Windows 10</td>
+        </tr>
+    </table>
+</section>
+
+<section id="monitorizare" ondblclick="pornesteSlideShow()">
+    <h2>Monitorizare resurse</h2>
+    <p>
+        Mai jos sunt prezentate capturi de ecran cu monitorizarea resurselor
+        sistemului în timpul utilizării unei aplicații de streaming video
+        (YouTube).
+    </p>
+    <div id="imagini">
+        <img src="cpu.png" alt="Utilizare CPU">
+        <img src="memorie.png" alt="Utilizare memorie">
+        <img src="disk.png" alt="Utilizare disk">
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
